@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+
+RESUME_BULLETS.md
+STUDY_GUIDE.md
+DEMO_SCRIPT.md
